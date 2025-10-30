@@ -1,0 +1,20 @@
+{
+  "name": "quah2o-platform",
+  "version": "1.0.0",
+  "description": "QuaH₂O - Smart Water Quality Monitoring Platform",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["water-quality", "iot", "monitoring", "raspberry-pi", "mqtt"],
+  "author": "QuaH₂O Team",
+  "license": "MIT"
+}
